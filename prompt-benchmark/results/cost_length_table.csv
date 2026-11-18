@@ -1,0 +1,9 @@
+technique,model,avg_input_tokens,avg_output_tokens,avg_reasoning_tokens,avg_latency_s,avg_cost_usd
+cot,openai/gpt-oss-120b,171.93,204.84,69.78,2.96,0.000149
+few_shot,openai/gpt-oss-120b,468.93,89.84,75.71,2.79,0.000124
+few_shot_cot,openai/gpt-oss-120b,775.93,196.25,65.07,4.65,0.000234
+zero_shot,openai/gpt-oss-120b,159.93,78.24,64.04,2.24,7.1e-05
+cot,openai/gpt-oss-20b,171.93,84.25,57.38,2.09,3.8e-05
+few_shot,openai/gpt-oss-20b,468.93,78.23,64.09,2.66,5.9e-05
+few_shot_cot,openai/gpt-oss-20b,775.93,106.36,74.3,3.58,9e-05
+zero_shot,openai/gpt-oss-20b,159.93,71.04,56.87,2.2,3.3e-05

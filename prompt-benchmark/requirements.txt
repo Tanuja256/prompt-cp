@@ -1,0 +1,9 @@
+datasets>=2.18
+groq>=0.9
+python-dotenv>=1.0
+pandas>=2.0
+matplotlib>=3.7
+tqdm>=4.66
+pytest>=7.0
+streamlit>=1.50   # the app (app.py, views/, ui/)
+plotly>=5.20      # interactive charts in the app

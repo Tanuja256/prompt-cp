@@ -1,0 +1,5 @@
+technique,openai/gpt-oss-20b,openai/gpt-oss-120b
+zero_shot,0.0,0.0
+few_shot,0.0,0.0
+cot,0.013333333333333334,0.0
+few_shot_cot,0.006666666666666667,0.0
